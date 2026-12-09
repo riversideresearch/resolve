@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/resolve_square_white.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -721,6 +721,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#claude" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claude
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#gemini" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1376,6 +1387,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#claude" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claude
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#gemini" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1468,7 +1490,7 @@ Finally, an LLM is used to extract the vulnerable file and function from the nat
 <h3 id="options">Options<a class="headerlink" href="#options" title="Permanent link">&para;</a></h3>
 <ul>
 <li><code>-o</code>, <code>--out</code> -- path for the output <code>vulnerabilities.json</code> (defaults to <code>&lt;sbom&gt;.vuln.json</code>)</li>
-<li><code>-L</code>, <code>--llm-provider</code> <code>[{gemini,ollama,opencode}]</code> -- LLM backend used to extract the affected file and function from each CVE description. Omit it to skip extraction (those fields are reported as <code>UNKNOWN</code>); passing <code>-L</code> with no value uses <code>opencode</code>.</li>
+<li><code>-L</code>, <code>--llm-provider</code> <code>[{claude,gemini,ollama,opencode}]</code> -- LLM backend used to extract the affected file and function from each CVE description. Omit it to skip extraction (those fields are reported as <code>UNKNOWN</code>); passing <code>-L</code> with no value uses <code>opencode</code>.</li>
 <li><code>--id</code> <code>[ID ...]</code> -- only report the given vulnerability id(s)</li>
 <li><code>--min-score</code> -- minimum CVSS v3 base score for a CVE to be included. When set, CVEs that have no v3 score are also excluded (by default they are included).</li>
 </ul>
@@ -1484,7 +1506,10 @@ Finally, an LLM is used to extract the vulnerable file and function from the nat
 </code></pre></div>
 <p>See the <a href="../../../examples/sbom/">SBOM example</a> for an end-to-end walkthrough.</p>
 <h2 id="llm-providers">LLM Providers<a class="headerlink" href="#llm-providers" title="Permanent link">&para;</a></h2>
-<p>Affected-file/function extraction is optional; if you do not pass <code>-L</code>, those fields are left as <code>UNKNOWN</code> and no LLM is contacted. When enabled, the supported providers are Gemini, Ollama, and Opencode.</p>
+<p>Affected-file/function extraction is optional; if you do not pass <code>-L</code>, those fields are left as <code>UNKNOWN</code> and no LLM is contacted. When enabled, the supported providers are Claude, Gemini, Ollama, and Opencode.</p>
+<h3 id="claude">Claude<a class="headerlink" href="#claude" title="Permanent link">&para;</a></h3>
+<p>To use Claude, the <code>claude</code> CLI (<a href="https://docs.anthropic.com/en/docs/claude-code">Claude Code</a>) must be installed and authenticated, either through a prior <code>claude</code> login or by setting the <code>ANTHROPIC_API_KEY</code> environmental variable.</p>
+<p>This method uses the Claude Code CLI's default model.</p>
 <h3 id="gemini">Gemini<a class="headerlink" href="#gemini" title="Permanent link">&para;</a></h3>
 <p>To use Gemini, the <code>GEMINI_API_KEY</code> environmental variable must be set to a valid Google AI Studio API key.</p>
 <p>This method uses <code>gemini-2.5-flash</code> as the model.</p>
@@ -1547,10 +1572,10 @@ See the relevant documentation for details.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.action.edit"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "default": "latest", "provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.action.edit"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "default": "latest", "provider": "mike"}}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

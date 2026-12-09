@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/resolve_square_white.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1283,7 +1283,7 @@
 </code></pre></div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>The lookup queries <a href="https://nvd.nist.gov/">NIST's NVD</a> and <a href="https://cwe.mitre.org/">MITRE's CWE database</a> over the network, so a run needs internet access, plus the chosen LLM provider (<code>gemini</code>, <code>ollama</code>, or <code>opencode</code>) installed and authenticated. Without <code>-L</code>, the CVEs are still reported, but <code>affected_file</code> and <code>affected_function</code> come back as <code>UNKNOWN</code>.</p>
+<p>The lookup queries <a href="https://nvd.nist.gov/">NIST's NVD</a> and <a href="https://cwe.mitre.org/">MITRE's CWE database</a> over the network, so a run needs internet access, plus the chosen LLM provider (<code>gemini</code>, <code>ollama</code>, or <code>opencode</code>) installed and authenticated. Without <code>-L</code>, the CVEs are still reported, but <code>affected-file</code> and <code>affected-function</code> come back as <code>UNKNOWN</code>.</p>
 </div>
 <p>Under the hood the tool runs four steps (see the <a href="../../components/resolve-cli/sbom/">component docs</a> for detail):</p>
 <ol>
@@ -1297,14 +1297,14 @@
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">"vulnerabilities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">    </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"cve_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CVE-2026-34085"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"cve_description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fontconfig before 2.17.1 has an off-by-one error in allocation during sfnt capability handling, leading to a one-byte out-of-bounds write, and potentially a crash or code execution. This is in FcFontCapabilities in fcfreetype.c."</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"package_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fontconfig:fontconfig_project::fontconfig"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"package_version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2.2.1"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"cwe_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"193"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"cwe_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Off-by-one Error"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"affected_file"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fcfreetype.c"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"affected_function"</span><span class="p">:</span><span class="w"> </span><span class="s2">"FcFontCapabilities"</span>
+<span class="w">      </span><span class="nt">"cve-id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CVE-2026-34085"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"cve-description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fontconfig before 2.17.1 has an off-by-one error in allocation during sfnt capability handling, leading to a one-byte out-of-bounds write, and potentially a crash or code execution. This is in FcFontCapabilities in fcfreetype.c."</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"package-name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fontconfig:fontconfig_project::fontconfig"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"package-version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2.2.1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"cwe-id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"193"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"cwe-name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Off-by-one Error"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"affected-file"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fcfreetype.c"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"affected-function"</span><span class="p">:</span><span class="w"> </span><span class="s2">"FcFontCapabilities"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">]</span>
 <span class="p">}</span>
@@ -1366,10 +1366,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.action.edit"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "default": "latest", "provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.action.edit"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "default": "latest", "provider": "mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
